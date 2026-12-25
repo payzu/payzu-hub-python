@@ -1,0 +1,27 @@
+[project]
+name = "payzu-hub"
+version = "0.1.0"
+description = "SDK oficial Python da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks."
+authors = [{ name = "PayZu", email = "suporte@payzu.com.br" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+keywords = ["payzu","conta","pix","pagamentos","payments","brasil","sdk","api"]
+requires-python = ">=3.10"
+dependencies = [
+  "urllib3 (>=2.8.0,<3.0.0)",
+  "python-dateutil (>=2.8.2)",
+  "pydantic (>=2.11)",
+  "typing-extensions (>=4.7.1)",
+]
+
+[project.urls]
+Documentation = "https://docs.payzu.com.br"
+Repository = "https://github.com/payzu/payzu-hub-python"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["payzu_hub*"]
