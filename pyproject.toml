@@ -1,6 +1,6 @@
 [project]
 name = "payzu-hub"
-version = "0.1.0"
+version = "0.1.1"
 description = "SDK oficial Python da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks."
 authors = [{ name = "PayZu", email = "suporte@payzu.com.br" }]
 license = "MIT"
